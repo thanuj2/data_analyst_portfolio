@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Thanuj | Data Analyst Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Thanuj</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<section id="home">
+
+<img src="assets/profile.png" class="profile">
+
+<h1>Chaduvu Thanuj</h1>
+
+<h3>Data Analyst</h3>
+
+<p>Python | SQL | Power BI | Data Visualization</p>
+
+<div class="social">
+
+<a href="https://github.com/thanuj2" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/chaduvu-thanuj04" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+</div>
+
+</section>
+
+
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am a Data Analyst passionate about transforming raw data
+into meaningful insights. I work with Python, SQL and Power BI
+to analyze data, build dashboards and generate business insights.
+
+</p>
+
+</section>
+
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill">
+
+<p>Python</p>
+<div class="bar"><div class="progress python"></div></div>
+
+<p>SQL</p>
+<div class="bar"><div class="progress sql"></div></div>
+
+<p>Power BI</p>
+<div class="bar"><div class="progress powerbi"></div></div>
+
+<p>Excel</p>
+<div class="bar"><div class="progress excel"></div></div>
+
+</div>
+
+</section>
+
+
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="project-card" onclick="openModal('netflix')">
+
+<h3>Netflix Content Analysis</h3>
+
+</div>
+
+<div class="project-card" onclick="openModal('ecommerce')">
+
+<h3>Ecommerce Sales Analytics</h3>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="resume">
+
+<h2>Resume</h2>
+
+<a class="btn" href="resume/thanuj_resume.pdf" target="_blank">
+
+Download Resume
+
+</a>
+
+</section>
+
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: chaduvuthanuj@gmail.com</p>
+
+<div class="social">
+
+<a href="https://github.com/thanuj2" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/chaduvu-thanuj04" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 Thanuj | Data Analyst Portfolio</p>
+
+</footer>
+
+
+
+<div id="netflix" class="modal">
+
+<div class="modal-content">
+
+<span onclick="closeModal('netflix')" class="close">&times;</span>
+
+<h2>Netflix Content Analysis</h2>
+
+<p>
+
+Analyzed Netflix dataset using SQL to discover trends
+in movies, TV shows, ratings and top producing countries.
+
+</p>
+
+<img src="assets/netflix.png">
+
+<br><br>
+
+<a href="https://github.com/thanuj2/Netflix-Content-Analysis"
+target="_blank" class="btn">
+
+View GitHub Repository
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<div id="ecommerce" class="modal">
+
+<div class="modal-content">
+
+<span onclick="closeModal('ecommerce')" class="close">&times;</span>
+
+<h2>Ecommerce Sales Analytics</h2>
+
+<p>
+
+Analyzed ecommerce sales data using Python, SQL and Power BI.
+The project includes RFM customer segmentation and sales insights.
+
+</p>
+
+<img src="assets/ecommerce.png">
+
+<br><br>
+
+<a href="https://github.com/thanuj2/Ecommerce-Sales-Analytics"
+target="_blank" class="btn">
+
+View GitHub Repository
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
